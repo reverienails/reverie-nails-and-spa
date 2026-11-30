@@ -314,7 +314,7 @@ Customers can opt in to text messages in two ways. Opting in is always optional.
 
 (a) The online booking form at https://book.reverienailstx.com/book. The same two boxes are on https://book.reverienailstx.com/embed.
 
-(b) The public Rewards page at https://book.reverienailstx.com/rewards. Customers can open that page themselves or reach it from a QR code or a tablet at the front counter. The QR code and the tablet open that page. They do not sign anyone up for texts on their own.
+(b) The public Rewards page at https://book.reverienailstx.com/rewards. Customers can open that page themselves or reach it from a tablet at the front counter. The tablet opens that page. It does not sign anyone up for texts on its own.
 
 Appointment texts are confirmations, manage-appointment links, reminders, appointment change and cancellation notices, and a one-time review request after a visit. Those texts go only to someone who checks the appointment-text box. Message frequency varies, typically a confirmation and one or two reminders per appointment, and one review request per visit.
 
