@@ -310,21 +310,30 @@ If a guest cannot make an appointment, the site asks them to give as much notice
 
 ## Text messages
 
-https://book.reverienailstx.com/book and https://book.reverienailstx.com/embed each show two separate SMS checkboxes. Both are optional. Both start unchecked. Neither is required to book.
+Customers can opt in to text messages in two ways. Opting in is always optional. The text boxes are unchecked by default. Joining rewards does not require texts.
 
-Checkbox 1 is appointment texts: confirmations, reminders, changes, and a one-time review request after the visit. Those texts go only to someone who checks checkbox 1. Message frequency varies.
+(a) The online booking form at https://book.reverienailstx.com/book. The same two boxes are on https://book.reverienailstx.com/embed.
 
-Checkbox 2 is marketing texts: rebooking reminders, rewards updates, specials, and promotions, up to 4 messages per month. Those texts go only to someone who checks checkbox 2.
+(b) The public Rewards page at https://book.reverienailstx.com/rewards. Customers can open that page themselves or reach it from a QR code or a tablet at the front counter. The QR code and the tablet open that page. They do not sign anyone up for texts on their own.
 
-The form does not use keyword text-to-join, paper forms, QR codes, or verbal consent as the way to opt in. Reply STOP to opt out of all texts. Reply HELP for help. The salon number is (682) 224-5688. Message and data rates may apply.
+Appointment texts are confirmations, manage-appointment links, reminders, appointment change and cancellation notices, and a one-time review request after a visit. Those texts go only to someone who checks the appointment-text box. Message frequency varies, typically a confirmation and one or two reminders per appointment, and one review request per visit.
 
-Checkbox 1 wording: "I agree to receive text messages from Reverie Nails & Spa about my appointments (confirmations, reminders, changes) and a one-time review request after my visit. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help. Consent is not required to book."
+Specials and rewards texts are rebook reminders, rewards updates, specials, and promotions, up to 4 promotional messages per month. Those texts go only to someone who checks that box.
 
-Checkbox 2 wording: "I agree to receive marketing texts from Reverie Nails & Spa, including rebooking reminders, rewards updates, specials, and promotions. Up to 4 messages per month. Message and data rates may apply. Reply STOP to opt out, HELP for help. Consent is not required to book."
+Checking a text box is not required to book, to join rewards, or to receive salon services. We do not accept verbal consent for texts. We do not use keyword text-to-join or paper forms.
 
-Privacy Policy, updated November 11, 2026: https://www.reverienailstx.com/privacy
-Terms of Service, updated November 11, 2026: https://www.reverienailstx.com/terms
+Reply STOP to opt out of all texts. Reply HELP for help. The salon number is (682) 224-5688. Message and data rates may apply.
+
+The booking form and the Rewards page use these checkbox sentences. On the Rewards page the first box is labeled Appointment texts and the second box is labeled Specials and rewards texts.
+
+Appointment box: "I agree to receive text messages from Reverie Nails & Spa about my appointments (confirmations, reminders, changes) and a one-time review request after my visit. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help. Consent is not required to book."
+
+Specials and rewards box: "I agree to receive marketing texts from Reverie Nails & Spa, including rebooking reminders, rewards updates, specials, and promotions. Up to 4 messages per month. Message and data rates may apply. Reply STOP to opt out, HELP for help. Consent is not required to book."
+
+Privacy Policy, updated November 29, 2026: https://www.reverienailstx.com/privacy
+Terms of Service, updated November 29, 2026: https://www.reverienailstx.com/terms
 Opt-in page: https://www.reverienailstx.com/sms-opt-in/
+Rewards page: https://book.reverienailstx.com/rewards
 
 ## What the website does not list
 
