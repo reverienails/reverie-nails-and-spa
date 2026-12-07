@@ -108,16 +108,6 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-/* Great Vibes, used on the lash special. Latin only. */
-@font-face {
-  font-family: "Great Vibes";
-  src: url("assets/fonts/great-vibes-latin.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
 @font-face{font-family:"Font Awesome 6 Free";font-style:normal;font-weight:900;font-display:swap;src:url("assets/vendor/fontawesome/fa-solid-900.woff2") format("woff2")}
 @font-face{font-family:"Font Awesome 6 Brands";font-style:normal;font-weight:400;font-display:swap;src:url("assets/vendor/fontawesome/fa-brands-400.woff2") format("woff2")}
 .fa,.fa-brands,.fa-solid,.fab,.fas{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;display:var(--fa-display,inline-block);font-style:normal;font-variant:normal;line-height:1;text-rendering:auto}
@@ -427,13 +417,6 @@
             gap: 0.65rem 0.85rem;
             margin-bottom: 1rem;
         }
-        .lash-through {
-            color: #9C526F;
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.14em;
-            text-transform: uppercase;
-        }
         .lash-photo {
             position: relative;
             width: 100%;
@@ -450,107 +433,8 @@
             height: auto;
             max-width: 100%;
         }
-        .lash-badge {
-            position: absolute;
-            top: 4.5%;
-            left: 3.5%;
-            background: #E85A9C;
-            color: #fff;
-            border-radius: 999px;
-            padding: 0.38em 0.8em 0.42em;
-            text-align: center;
-            line-height: 1;
-            box-shadow: 0 6px 16px rgba(44, 40, 36, 0.2);
-        }
-        .lash-badge-off {
-            display: block;
-            font-family: "Playfair Display", Georgia, serif;
-            font-weight: 500;
-            font-size: clamp(0.95rem, 2.5vw, 1.7rem);
-            font-size: clamp(0.95rem, 4.4cqw, 1.7rem);
-            letter-spacing: -0.02em;
-        }
-        .lash-badge-who {
-            display: block;
-            margin-top: 0.22em;
-            font-family: "Satoshi", system-ui, sans-serif;
-            font-weight: 600;
-            font-size: clamp(0.42rem, 1.15vw, 0.64rem);
-            font-size: clamp(0.42rem, 1.5cqw, 0.64rem);
-            letter-spacing: 0.12em;
-        }
-        .lash-caption {
-            position: absolute;
-            left: 50%;
-            bottom: 5%;
-            transform: translateX(-50%);
-            width: max-content;
-            max-width: 94%;
-            text-align: center;
-            pointer-events: none;
-        }
-        .lash-script {
-            display: block;
-            font-family: "Great Vibes", cursive;
-            font-weight: 400;
-            color: #F4A9CB;
-            font-size: clamp(1.45rem, 4.6vw, 3.35rem);
-            font-size: clamp(1.45rem, 7.4cqw, 3.35rem);
-            line-height: 0.95;
-            text-shadow:
-                0 2px 2px rgba(0, 0, 0, 0.9),
-                0 6px 16px rgba(0, 0, 0, 0.85),
-                0 0 22px rgba(0, 0, 0, 0.65);
-        }
-        .lash-years {
-            display: block;
-            margin-top: 0.12em;
-            color: #F7E6DA;
-            font-family: "Satoshi", system-ui, sans-serif;
-            font-weight: 600;
-            font-size: clamp(0.48rem, 1.35vw, 0.74rem);
-            font-size: clamp(0.48rem, 1.85cqw, 0.74rem);
-            letter-spacing: 0.14em;
-            line-height: 1.2;
-            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9), 0 2px 10px rgba(0, 0, 0, 0.75);
-        }
-        .lash-cols {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 1.15rem;
-        }
-        .lash-book {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 44px;
-            margin-top: 0.9rem;
-            padding: 0.65rem 1.15rem;
-            background: #E85A9C;
-            color: #fff;
-            border-radius: 999px;
-            font-weight: 600;
-            font-size: 0.95rem;
-            line-height: 1.2;
-            text-decoration: none;
-        }
-        .lash-book:hover {
-            background: #C84A7E;
-            color: #fff;
-        }
-        .lash-fine {
-            margin-top: 0.7rem;
-            font-size: 0.75rem;
-            line-height: 1.45;
-            color: #72675F;
-        }
         @media (min-width: 768px) {
             .lash-body { padding: 1.5rem; }
-            .lash-cols {
-                grid-template-columns: 1.15fr 0.85fr;
-                gap: 2rem;
-                align-items: start;
-            }
         }
     </style>
 
@@ -1459,6 +1343,7 @@ footer a:not([class*="inline-flex"]):not([class~="block"]),nav[aria-label="Servi
                         <a href="gel-x-saginaw-tx/" class="underline hover:text-[#2C2824]">Gel-X</a>
                         <a href="acrylics-saginaw-tx/" class="underline hover:text-[#2C2824]">Acrylics</a>
                         <a href="builder-gel-saginaw-tx/" class="underline hover:text-[#2C2824]">Builder gel</a>
+                        <a href="solar-nails-saginaw-tx/" class="underline hover:text-[#2C2824]">Solar Nails</a>
                         <a href="lash-extensions-saginaw-tx/" class="underline hover:text-[#2C2824]">Lashes</a>
                         <a href="our-team/" class="underline hover:text-[#2C2824]">Meet our team</a>
                         <a href="faq/" class="underline hover:text-[#2C2824]">FAQ</a>
@@ -1683,6 +1568,8 @@ footer a:not([class*="inline-flex"]):not([class~="block"]),nav[aria-label="Servi
                 <a href="acrylics-saginaw-tx/" class="hover:text-white">Acrylics in Saginaw</a>
                 <span class="mx-2" aria-hidden="true">·</span>
                 <a href="builder-gel-saginaw-tx/" class="hover:text-white">Builder gel in Saginaw</a>
+                <span class="mx-2" aria-hidden="true">·</span>
+                <a href="solar-nails-saginaw-tx/" class="hover:text-white">Solar Nails</a>
                 <span class="mx-2" aria-hidden="true">·</span>
                 <a href="lash-extensions-saginaw-tx/" class="hover:text-white">Lash extensions in Saginaw</a>
                 <span class="mx-2" aria-hidden="true">·</span>
@@ -2268,74 +2155,6 @@ footer a:not([class*="inline-flex"]):not([class~="block"]),nav[aria-label="Servi
             }
         }
 
-        function renderLashSpecial(active) {
-            const src = active.image || '';
-            const srcset = active.imageSrcset || '';
-            const width = active.imageWidth || 1600;
-            const height = active.imageHeight || 919;
-            const alt = String(active.imageAlt || 'Full lash extension set by Trang at Reverie Nails & Spa')
-                .replace(/&/g, '&amp;')
-                .replace(/"/g, '&quot;');
-            const srcsetAttr = srcset
-                ? ` srcset="${srcset}" sizes="(min-width: 768px) min(1056px, calc(100vw - 96px)), calc(100vw - 88px)"`
-                : '';
-            return `
-      <div class="lash-card">
-        <a class="lash-hh" href="https://book.reverienailstx.com/book">
-          <span class="lash-hh-pill">🥂 HAPPY HOUR</span>
-          <span class="lash-hh-offer">15% off all services<span class="lash-hh-when"> · Monday–Thursday before 3 PM</span></span>
-          <span class="lash-hh-book">Book now ›</span>
-        </a>
-        <div class="lash-body">
-          <div class="lash-kicker">
-            <span class="inline-flex items-center gap-x-2 text-xs font-medium tracking-[1px] px-3 py-1 rounded-full bg-white text-[#E85A9C]">
-              <i class="fa-solid fa-sparkles"></i>
-              <span>CURRENT SPECIAL</span>
-            </span>
-            <span class="lash-through">Now through Thanksgiving</span>
-          </div>
-          <div class="lash-photo">
-            <img id="specials-random-img"
-                 src="${src}"${srcsetAttr}
-                 width="${width}"
-                 height="${height}"
-                 alt="${alt}"
-                 loading="lazy"
-                 decoding="async">
-            <div class="lash-badge">
-              <span class="lash-badge-off">25% off</span>
-              <span class="lash-badge-who">FIRST-TIME CLIENTS</span>
-            </div>
-            <div class="lash-caption">
-              <span class="lash-script">Lashes by Trang</span>
-              <span class="lash-years">15+ YEARS OF LASH ARTISTRY</span>
-            </div>
-          </div>
-          <div class="lash-cols">
-            <div>
-              <div class="font-medium text-xl md:text-2xl tracking-tight text-[#2C2824] mb-3">
-                Lash Special: 25% off for first-time lash clients ✨<br><span class="text-base font-normal text-[#B89A94]">Fuller, fluttery lashes for the holidays 🩷</span>
-              </div>
-              <div class="text-[#655C54] leading-relaxed text-[15px]">
-                <p>Treat yourself to fuller, fluttery lashes this season. Trang brings more than 15 years of lash artistry to every set, shaping each one to fit your eyes and your style, from soft and natural to full glam.</p>
-              </div>
-            </div>
-            <div>
-              <ul class="list-none pl-0 my-2 space-y-1 text-[#655C54] leading-relaxed text-[15px]">
-                <li>✨ First-time lash clients: 25% off</li>
-                <li>💕 Returning lash clients: 15% off</li>
-                <li>📅 Now through Nov 26, by appointment only</li>
-                <li>📲 Book online <a class="underline text-[#E85A9C] hover:text-[#2C2824]" href="https://book.reverienailstx.com/book">book.reverienailstx.com/book</a></li>
-                <li>Or give us a call <a class="underline text-[#E85A9C] hover:text-[#2C2824]" href="tel:6822245688">(682) 224-5688</a></li>
-              </ul>
-              <a class="lash-book" href="https://book.reverienailstx.com/book">Book lashes with Trang →</a>
-              <p class="lash-fine">Good through Nov 26, 2026. Lashes by appointment only. Can't be combined with other discounts or specials.</p>
-            </div>
-          </div>
-        </div>
-      </div>`;
-        }
-
         function renderPosterSpecial(active) {
             const src = active.image || '';
             const srcset = active.imageSrcset || '';
@@ -2394,11 +2213,6 @@ footer a:not([class*="inline-flex"]):not([class~="block"]),nav[aria-label="Servi
                 active = data.specials[data.current] || Object.values(data.specials)[0];
             } else if (data.title) {
                 active = data;
-            }
-
-            if (active && active.layout === 'lash') {
-                container.innerHTML = renderLashSpecial(active);
-                return;
             }
 
             if (active && active.layout === 'poster') {
