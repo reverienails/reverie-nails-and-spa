@@ -20,9 +20,24 @@
 const specialsData = {
   // === CHANGE THIS TO SWITCH THE DISPLAYED SPECIAL ===
   // Use the key of the special you want to show right now (e.g. "basic" or "july4")
-  current: "lashTrang",
+  current: "seasonalPedi",
 
   specials: {
+    "seasonalPedi": {
+      title: 'Our Gift to You This Season<br><span class="text-base font-normal text-[#B89A94]">The Seasonal Pedi · Sugarplum or Peppermint Swirl</span>',
+      description: `<p>This season, we wanted to give you more — not charge you more. The Seasonal Pedi is still $55, and still includes everything you'd expect: a full 18-minute massage, hot stones, paraffin wax, cuticle and callus care, and a finishing exfoliation. What's new this year is the hot steam — something we usually only add to our $80 pedicures — built in to help fight the cold and let the warmth really sink in.</p>
+<p class="mt-3">Choose Sugarplum or Peppermint Swirl, both vegan, both built on organic olive oil.</p>
+<p class="mt-3">Walk-ins welcome — come sit a while and warm up.</p>
+<p class="mt-3">Want a set time? Book at <a class="underline text-[#E85A9C] hover:text-[#2C2824]" href="https://book.reverienailstx.com/book">book.reverienailstx.com/book</a> or call <a class="underline text-[#E85A9C] hover:text-[#2C2824]" href="tel:6822245688">(682) 224-5688</a>.</p>`,
+      folder: 'seasonal pedi',
+      image: 'assets/img/special-seasonal-pedi-1280.webp',
+      imageSrcset: 'assets/img/special-seasonal-pedi-640.webp 640w, assets/img/special-seasonal-pedi-960.webp 960w, assets/img/special-seasonal-pedi-1280.webp 1280w, assets/img/special-seasonal-pedi-1600.webp 1600w',
+      imageWidth: 1280,
+      imageHeight: 808,
+      imageFit: 'contain',
+      imageAlt: 'Sugarplum and Peppermint Swirl pedicure trays set for the holidays at Reverie Nails and Spa',
+      layout: 'poster'
+    },
     "lashTrang": {
       title: 'Lash Special: 25% off for first-time lash clients ✨<br><span class="text-base font-normal text-[#B89A94]">Fuller, fluttery lashes for the holidays 🩷</span>',
       description: `<p class="mb-2">Treat yourself to fuller, fluttery lashes this season. Trang brings more than 15 years of lash artistry to every set, shaping each one to fit your eyes and your style, from soft and natural to full glam.</p>
