@@ -436,6 +436,104 @@
         @media (min-width: 768px) {
             .lash-body { padding: 1.5rem; }
         }
+
+        /* Christmas gift card giveaway. Sits above the Seasonal Pedi card. */
+        .giveaway-card {
+            display: flex;
+            flex-direction: column;
+            background: #F2EDE6;
+            border: 1px solid #E5DFD6;
+            border-radius: 1.5rem;
+            padding: 1.25rem;
+            margin: 0 0 1.25rem;
+        }
+        .giveaway-photo {
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 24px rgba(44, 40, 36, 0.14);
+            line-height: 0;
+            margin-bottom: 1.25rem;
+        }
+        .giveaway-photo img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+        .giveaway-kicker {
+            display: inline-flex;
+            align-items: center;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            line-height: 1;
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            background: #fff;
+            color: #E85A9C;
+            margin-bottom: 0.85rem;
+        }
+        .giveaway-title {
+            font-weight: 500;
+            font-size: 1.25rem;
+            letter-spacing: -0.025em;
+            color: #2C2824;
+            margin: 0 0 0.75rem;
+        }
+        .giveaway-copy p {
+            color: #655C54;
+            line-height: 1.625;
+            font-size: 15px;
+            margin: 0.75rem 0 0;
+        }
+        .giveaway-copy p:first-of-type {
+            margin-top: 0;
+        }
+        .giveaway-copy a {
+            color: #E85A9C;
+            text-decoration: underline;
+        }
+        .giveaway-copy a:hover {
+            color: #2C2824;
+        }
+        .giveaway-copy a.giveaway-book {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            margin-top: 1rem;
+            padding: 0.75rem 1.5rem;
+            border-radius: 999px;
+            background: #E85A9C;
+            color: #fff;
+            font-size: 0.875rem;
+            font-weight: 500;
+            text-decoration: none;
+        }
+        .giveaway-copy a.giveaway-book:hover {
+            background: #C84A7E;
+            color: #fff;
+        }
+        @media (min-width: 768px) {
+            .giveaway-card {
+                flex-direction: row;
+                align-items: center;
+                gap: 1.5rem;
+                padding: 1.5rem;
+            }
+            .giveaway-photo {
+                flex: 0 0 42%;
+                width: 42%;
+                max-width: 420px;
+                margin-bottom: 0;
+            }
+            .giveaway-copy {
+                flex: 1 1 auto;
+                min-width: 0;
+            }
+            .giveaway-title {
+                font-size: 1.5rem;
+            }
+        }
     </style>
 
     <!-- AI & Agent-Friendly Structured Data (JSON-LD) -->
@@ -1038,9 +1136,27 @@ footer a:not([class*="inline-flex"]):not([class~="block"]),nav[aria-label="Servi
       when the special changes, or Google keeps the old offer.
     -->
     <div id="specials-banner" class="max-w-6xl mx-auto px-6 pb-8">
-      <!-- Plain-HTML copy of specialsData.specials.seasonalPedi in assets/Current Specials/specials-data.js.
-           renderSpecialsBanner() replaces this block when JavaScript runs, so it is not shown twice.
-           When the special changes, update this HTML and specials-data.js together. -->
+      <!-- Plain HTML for Google. renderSpecialsBanner() replaces this whole block on load,
+           so the giveaway and the Seasonal Pedi are each written here and in that function.
+           The giveaway card shows December 16 through December 24, 2026, Central time.
+           The Seasonal Pedi wording matches specialsData.specials.seasonalPedi. -->
+      <div class="giveaway-card">
+        <div class="giveaway-photo">
+          <img src="assets/img/special-christmas-giveaway-1080.webp"
+               width="1080"
+               height="1350"
+               alt="Christmas gift card giveaway at Reverie Nails and Spa in Saginaw, $100 and $200 gift cards, December 16 to 24"
+               loading="lazy"
+               decoding="async">
+        </div>
+        <div class="giveaway-copy">
+          <div class="giveaway-kicker">CHRISTMAS GIVEAWAY</div>
+          <div class="giveaway-title">Win a $100 or $200 Gift Card</div>
+          <p>From December 16 through December 24, every visit of $45 or more gets you one entry. Come in more than once and you get more chances to win. We'll draw both winners when we reopen after Christmas.</p>
+          <p>Walk-ins welcome, or book at <a href="https://book.reverienailstx.com/book">book.reverienailstx.com/book</a>, or call <a href="tel:6822245688">(682) 224-5688</a>.</p>
+          <a class="giveaway-book" href="https://book.reverienailstx.com/book">Book online</a>
+        </div>
+      </div>
       <div class="lash-card">
         <a class="lash-hh" href="https://book.reverienailstx.com/book">
           <span class="lash-hh-pill">🥂 HAPPY HOUR</span>
@@ -2265,6 +2381,46 @@ footer a:not([class*="inline-flex"]):not([class~="block"]),nav[aria-label="Servi
             }
         }
 
+        function christmasGiveawayIsOn() {
+            // Homepage card only. The calendar date is America/Chicago.
+            // This does not read or change any booking date, time, or slot.
+            var parts = new Intl.DateTimeFormat('en-US', {
+                timeZone: 'America/Chicago',
+                year: 'numeric',
+                month: '2-digit',
+                day: '2-digit'
+            }).formatToParts(new Date());
+            var y = '', m = '', d = '';
+            for (var i = 0; i < parts.length; i++) {
+                if (parts[i].type === 'year') y = parts[i].value;
+                if (parts[i].type === 'month') m = parts[i].value;
+                if (parts[i].type === 'day') d = parts[i].value;
+            }
+            var ymd = y + '-' + m + '-' + d;
+            return ymd >= '2026-12-16' && ymd <= '2026-12-24';
+        }
+
+        function renderChristmasGiveawayCard() {
+            return `
+      <div class="giveaway-card">
+        <div class="giveaway-photo">
+          <img src="assets/img/special-christmas-giveaway-1080.webp"
+               width="1080"
+               height="1350"
+               alt="Christmas gift card giveaway at Reverie Nails and Spa in Saginaw, $100 and $200 gift cards, December 16 to 24"
+               loading="lazy"
+               decoding="async">
+        </div>
+        <div class="giveaway-copy">
+          <div class="giveaway-kicker">CHRISTMAS GIVEAWAY</div>
+          <div class="giveaway-title">Win a $100 or $200 Gift Card</div>
+          <p>From December 16 through December 24, every visit of $45 or more gets you one entry. Come in more than once and you get more chances to win. We'll draw both winners when we reopen after Christmas.</p>
+          <p>Walk-ins welcome, or book at <a href="https://book.reverienailstx.com/book">book.reverienailstx.com/book</a>, or call <a href="tel:6822245688">(682) 224-5688</a>.</p>
+          <a class="giveaway-book" href="https://book.reverienailstx.com/book">Book online</a>
+        </div>
+      </div>`;
+        }
+
         function renderPosterSpecial(active) {
             const src = active.image || '';
             const srcset = active.imageSrcset || '';
@@ -2325,8 +2481,10 @@ footer a:not([class*="inline-flex"]):not([class~="block"]),nav[aria-label="Servi
                 active = data;
             }
 
+            const giveaway = christmasGiveawayIsOn() ? renderChristmasGiveawayCard() : '';
+
             if (active && active.layout === 'poster') {
-                container.innerHTML = renderPosterSpecial(active);
+                container.innerHTML = giveaway + renderPosterSpecial(active);
                 return;
             }
 
@@ -2394,7 +2552,7 @@ footer a:not([class*="inline-flex"]):not([class~="block"]),nav[aria-label="Servi
                 `;
             }
 
-            container.innerHTML = html;
+            container.innerHTML = giveaway + html;
 
         }
 
